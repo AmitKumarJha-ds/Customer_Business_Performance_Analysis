@@ -56,3 +56,5 @@ Build the controlled MySQL importer and reconcile all eight database tables agai
 The [exploratory notebook](notebooks/03_exploratory_data_analysis.ipynb) and [findings](documentation/findings_and_recommendations.md) cover delivered sales, repeat orders, and delivery performance. Rebuild the [aggregate results](outputs/summaries/delivered_kpis.json) and monthly chart with `python -m src.metrics`.
 
 ![Delivered item revenue by purchase month](outputs/figures/delivered_item_revenue.png)
+
+The [category, seller and RFM notebook](notebooks/04_advanced_customer_business_analysis.ipynb) extends the baseline. Run `python -m src.segmentation` to reproduce the [aggregate results](outputs/summaries/segmentation.json) and [category chart](outputs/figures/top_delivered_categories.png).

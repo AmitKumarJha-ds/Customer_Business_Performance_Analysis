@@ -1,0 +1,84 @@
+{
+  "rfm_reference_date": "2018-08-30",
+  "segments": [
+    {
+      "segment": "At risk",
+      "customers": 1266,
+      "delivered_orders": 2631,
+      "item_revenue_cents": 32222072
+    },
+    {
+      "segment": "Champions",
+      "customers": 493,
+      "delivered_orders": 1098,
+      "item_revenue_cents": 18920526
+    },
+    {
+      "segment": "Other",
+      "customers": 69183,
+      "delivered_orders": 70333,
+      "item_revenue_cents": 956992476
+    },
+    {
+      "segment": "Recent one-time",
+      "customers": 22416,
+      "delivered_orders": 22416,
+      "item_revenue_cents": 314014737
+    }
+  ],
+  "top_categories": [
+    {
+      "label": "health_beauty",
+      "item_revenue_cents": 123313172,
+      "distinct_orders": 8647
+    },
+    {
+      "label": "watches_gifts",
+      "item_revenue_cents": 116617698,
+      "distinct_orders": 5495
+    },
+    {
+      "label": "bed_bath_table",
+      "item_revenue_cents": 102343476,
+      "distinct_orders": 9272
+    },
+    {
+      "label": "sports_leisure",
+      "item_revenue_cents": 95485255,
+      "distinct_orders": 7530
+    },
+    {
+      "label": "computers_accessories",
+      "item_revenue_cents": 88872461,
+      "distinct_orders": 6530
+    },
+    {
+      "label": "furniture_decor",
+      "item_revenue_cents": 71192769,
+      "distinct_orders": 6307
+    },
+    {
+      "label": "housewares",
+      "item_revenue_cents": 61562869,
+      "distinct_orders": 5743
+    },
+    {
+      "label": "cool_stuff",
+      "item_revenue_cents": 61020410,
+      "distinct_orders": 3559
+    },
+    {
+      "label": "auto",
+      "item_revenue_cents": 57896665,
+      "distinct_orders": 3810
+    },
+    {
+      "label": "toys",
+      "item_revenue_cents": 47128648,
+      "distinct_orders": 3804
+    }
+  ],
+  "active_delivered_sellers": 2970,
+  "top_ten_seller_revenue_cents": 175480000,
+  "delivered_item_revenue_cents": 1322149811
+}

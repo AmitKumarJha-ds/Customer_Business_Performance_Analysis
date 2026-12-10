@@ -10,3 +10,11 @@ Source: [aggregate KPI output](../outputs/summaries/delivered_kpis.json), with c
 | How did delivered orders score? | Mean score was 4.16/5 across 96,361 review records on delivered orders. | Use ratings alongside coverage and operational measures. Review availability may be selective and the mean gives each review record, not each order, equal weight. |
 
 These figures are not yet reconciled against a live MySQL server or DAX. No intervention or commercial improvement was measured.
+
+## Category, seller and RFM follow-up
+
+Source: [segment and concentration aggregates](../outputs/summaries/segmentation.json) and [category chart](../outputs/figures/top_delivered_categories.png).
+
+- **Category:** Health and beauty led delivered item revenue at **BRL 1,233,131.72** across **8,647 distinct orders**. Investigate assortment and delivery outcomes for high-revenue categories before reallocating resources. An order can appear in more than one category; category order counts are not additive.
+- **Seller concentration:** The top ten of **2,970 sellers with delivered items** accounted for **BRL 1,754,800.00**, about **13.27%** of delivered item revenue. Review exposure by seller and product category together; a revenue ranking does not show seller profitability or service quality.
+- **RFM:** Using **2018-08-30** as the reference date, the rules identified **22,416 Recent one-time**, **1,266 At risk**, **493 Champions**, and **69,183 Other** customers. Use these groups to frame a retrospective retention analysis, not as present-day outreach lists. The large Other segment and many tied frequencies limit the granularity of these rules. “At risk” is a descriptive label, not a validated churn prediction.
