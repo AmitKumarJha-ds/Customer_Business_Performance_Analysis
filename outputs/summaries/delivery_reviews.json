@@ -1,0 +1,19 @@
+{
+  "on_time": {
+    "eligible_orders": 88644,
+    "reviewed_orders": 88163,
+    "review_coverage": 0.9945738008212626,
+    "mean_score": 4.294292012144172,
+    "median_score": 5.0,
+    "std_score": 1.146029138009129
+  },
+  "late": {
+    "eligible_orders": 7826,
+    "reviewed_orders": 7661,
+    "review_coverage": 0.9789164324048045,
+    "mean_score": 2.566505678109907,
+    "median_score": 2.0,
+    "std_score": 1.6578149983636137
+  },
+  "late_minus_on_time_mean": -1.7277863340342652
+}

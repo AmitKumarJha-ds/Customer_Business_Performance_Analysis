@@ -16,7 +16,7 @@ The [verified audit](outputs/summaries/source_audit.json) found that all eight t
 
 ## Attribution and license
 
-Dataset attribution: Olist, *Brazilian E-Commerce Public Dataset by Olist*, distributed on Kaggle. The upstream dataset license has not yet been independently verified in this environment. The existing [MIT license](LICENSE) covers project code, not the Olist dataset. No source CSVs are distributed here.
+Dataset attribution: Olist, *Brazilian E-Commerce Public Dataset by Olist*, distributed on Kaggle. Olist’s official Kaggle data card lists [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): credit the source, link the license, indicate changes, use licensed material noncommercially, and share adaptations under the same license. The existing [MIT license](LICENSE) covers project code, not the Olist dataset. No source CSVs are distributed here.
 
 ## Dataset inspection
 
@@ -58,3 +58,28 @@ The [exploratory notebook](notebooks/03_exploratory_data_analysis.ipynb) and [fi
 ![Delivered item revenue by purchase month](outputs/figures/delivered_item_revenue.png)
 
 The [category, seller and RFM notebook](notebooks/04_advanced_customer_business_analysis.ipynb) extends the baseline. Run `python -m src.segmentation` to reproduce the [aggregate results](outputs/summaries/segmentation.json) and [category chart](outputs/figures/top_delivered_categories.png).
+
+## Portfolio report and handoff
+
+- [Final project report (PDF)](reports/Final_Project_Report.pdf)
+- [Power BI Desktop model and page specification](dashboard/data_model.md) · [DAX definitions](dashboard/dax_measures.md)
+- [Validation and release status](documentation/validation_status.md)
+
+Rebuild the review comparison and PDF after generating the KPI and segmentation artifacts:
+
+```sh
+python -m src.delivery_analysis
+python -m src.reporting
+```
+
+```mermaid
+flowchart LR
+    A[Local Olist CSVs] --> B[Source audit and profiling]
+    B --> C[Typed cleaning and reload checks]
+    C --> D[Python KPIs, RFM and review analysis]
+    D --> E[Aggregate Excel, charts and PDF]
+    C -. live validation pending .-> F[MySQL schema and analytics]
+    C --> G[Local Power BI export]
+    F -. optional source .-> H[Power BI Desktop model]
+    G -. Desktop validation pending .-> H
+```
