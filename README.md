@@ -1,6 +1,6 @@
 # Customer and Business Performance Analytics Decision Support Platform
 
-InsightMart India is a fictional academic case study. The transaction records are from the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), covering primarily 2016–2018 in Brazil. They are not Indian transactions. This project is in development; the current milestone validates source intake, not business KPIs.
+InsightMart India is a fictional academic case study. The transaction records are from the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), covering primarily 2016–2018 in Brazil. They are not Indian transactions. This project is in development; source intake and profiling are verified, but business KPIs are not yet validated. See the [business brief](documentation/business_context.md) for stakeholders, questions, and hypotheses.
 
 ## Source intake
 
@@ -18,6 +18,21 @@ The [verified audit](outputs/summaries/source_audit.json) found that all eight t
 
 Dataset attribution: Olist, *Brazilian E-Commerce Public Dataset by Olist*, distributed on Kaggle. The upstream dataset license has not yet been independently verified in this environment. The existing [MIT license](LICENSE) covers project code, not the Olist dataset. No source CSVs are distributed here.
 
+## Dataset inspection
+
+- [Inspection notebook](notebooks/01_dataset_inspection.ipynb)
+- [Data quality workbook](reports/Data_Quality_Summary.xlsx)
+
+![Verified row counts for the eight source tables](outputs/figures/source_table_sizes.png)
+
+In an active Python 3.11 environment, reproduce the inspection and aggregate artifacts with:
+
+```sh
+python -m pip install -r requirements.txt
+python -m src.inspection
+jupyter nbconvert --to notebook --execute notebooks/01_dataset_inspection.ipynb --output-dir /tmp/olist-executed
+```
+
 ## Next milestone
 
-Profile and validate types, dates, numeric ranges, status values, and missingness in the inspection notebook. MySQL import and Power BI Desktop validation remain separate milestones; no database counts, DAX results, or dashboard files have been verified yet.
+Implement typed cleaning and test CSV export/reload parity without modifying the source. MySQL import and Power BI Desktop validation remain separate milestones; no database counts, DAX results, or dashboard files have been verified yet.
