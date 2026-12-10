@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the project code and attribute the Olist dataset separately."
+title: "Customer and Business Performance Analytics Decision Support Platform"
+type: software
+authors:
+  - family-names: Jha
+    given-names: Amit Kumar
+repository-code: "https://github.com/AmitKumarJha-ds/Customer_Business_Performance_Analysis"
+license: MIT
+references:
+  - type: data
+    title: "Brazilian E-Commerce Public Dataset by Olist"
+    authors:
+      - name: Olist
+    url: "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
+    license: CC-BY-NC-SA-4.0

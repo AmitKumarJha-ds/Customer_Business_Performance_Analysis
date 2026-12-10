@@ -22,3 +22,7 @@ Source: [segment and concentration aggregates](../outputs/summaries/segmentation
 ## Delivery and review comparison
 
 In the [order-level comparison](../outputs/summaries/delivery_reviews.json), late reviewed orders averaged **2.57/5** versus **4.29/5** for on-time reviewed orders, a difference of **−1.73 points**. Medians were 2 and 5, respectively. Review coverage was **97.89%** among 7,826 eligible late orders and **99.46%** among 88,644 eligible on-time orders. Multiple review records were averaged per order first. These are descriptive differences for the observed dataset, not a causal estimate. Investigate seller, region, time, and product mix before attributing the gap to delivery alone.
+
+## Delivery duration outliers
+
+In the [business KPI workbook](../reports/Business_KPI_Summary.xlsx), the median purchase-to-delivery duration was **10.22 days** across **96,470** eligible delivered orders; the 95th percentile was **29.27 days**. The descriptive 1.5×IQR upper fence flagged **4,896 orders** above **29.15 days**. No orders were removed on that basis. Investigate the long tail by date, state, and seller before treating the fence as a service-level target.

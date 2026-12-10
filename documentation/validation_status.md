@@ -4,8 +4,8 @@
 |---|---|
 | Source dataset | Eight supplied CSVs audited. Olist's official Kaggle data card confirms CC BY-NC-SA 4.0; project source code remains MIT. |
 | Inspection and cleaning | Both notebooks executed. Source hashes, table counts, keys, and 47 column blank counts reconciled. Data quality and cleaning workbooks reopened successfully. |
-| Analytics | Notebooks 03 and 04 executed. Python KPI baseline and RFM totals reconciled. Review comparison uses one score per reviewed order and exposes coverage. |
-| Publications | Aggregate JSON, three PNG charts, Excel inspection and cleaning reports, and a four-page portfolio PDF. No raw or processed CSVs in Git. |
+| Analytics | Notebooks 03 and 04 executed. Python KPI baseline and RFM totals reconciled. Review comparison uses one score per reviewed order and exposes coverage. Operational EDA includes state, payments, installments, and delivery-duration outlier flags. |
+| Publications | Aggregate JSON, three PNG charts, Excel inspection, cleaning and business KPI reports, and a four-page portfolio PDF. No raw or processed CSVs in Git. |
 | MySQL database and SQL | Candidate schema, importer and analytical scripts. Portable constraint and client parameter checks are not a MySQL import. Run SQL 01 in a fresh schema, execute the controlled importer, and verify SQL 02–07 on MySQL 8 before claiming validation. |
 | Power BI | Local eight-table export verified by Python. Model, page design and DAX are a desktop handoff, not a PBIX or a validated dashboard. Verify types, relationships, interactions and KPI parity on Windows before capturing authentic screenshots. |
 
