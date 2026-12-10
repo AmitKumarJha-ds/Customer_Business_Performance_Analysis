@@ -50,3 +50,9 @@ Build the controlled MySQL importer and reconcile all eight database tables agai
 
 - [KPI dictionary](documentation/kpi_dictionary.md): populations, grain, missing-value rules, and RFM scoring.
 - [Relational model and ER diagram](documentation/database_schema.md) and [MySQL 8 schema](sql/01_database_setup.sql). MySQL execution and import validation remain pending.
+
+## Verified Python KPI baseline
+
+The [exploratory notebook](notebooks/03_exploratory_data_analysis.ipynb) and [findings](documentation/findings_and_recommendations.md) cover delivered sales, repeat orders, and delivery performance. Rebuild the [aggregate results](outputs/summaries/delivered_kpis.json) and monthly chart with `python -m src.metrics`.
+
+![Delivered item revenue by purchase month](outputs/figures/delivered_item_revenue.png)
