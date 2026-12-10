@@ -44,4 +44,9 @@ python -m unittest discover -s tests -v
 
 ## Next milestone
 
-Define KPI populations and grains, then design the relational schema around the verified keys. MySQL import and Power BI Desktop validation remain separate milestones; no database counts, DAX results, or dashboard files have been verified yet.
+Build the controlled MySQL importer and reconcile all eight database tables against the source. MySQL import and Power BI Desktop validation remain separate milestones; no database counts, DAX results, or dashboard files have been verified yet.
+
+## KPI and schema design
+
+- [KPI dictionary](documentation/kpi_dictionary.md): populations, grain, missing-value rules, and RFM scoring.
+- [Relational model and ER diagram](documentation/database_schema.md) and [MySQL 8 schema](sql/01_database_setup.sql). MySQL execution and import validation remain pending.
