@@ -1,6 +1,6 @@
 # Customer and Business Performance Analytics Decision Support Platform
 
-InsightMart India is a fictional academic case study. The transaction records are from the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), covering primarily 2016–2018 in Brazil. They are not Indian transactions. This project is in development; source intake and profiling are verified, but business KPIs are not yet validated. See the [business brief](documentation/business_context.md) for stakeholders, questions, and hypotheses.
+InsightMart India is a fictional academic case study. The transaction records are from the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), covering primarily 2016–2018 in Brazil. They are not Indian transactions. This project is in development; source intake, profiling, and cleaning are verified, but business KPIs are not yet validated. See the [business brief](documentation/business_context.md) for stakeholders, questions, and hypotheses.
 
 ## Source intake
 
@@ -33,6 +33,15 @@ python -m src.inspection
 jupyter nbconvert --to notebook --execute notebooks/01_dataset_inspection.ipynb --output-dir /tmp/olist-executed
 ```
 
+## Cleaning and export
+
+See the [cleaning decisions](documentation/data_cleaning_log.md), [validation notebook](notebooks/02_data_cleaning_validation.ipynb), and [Excel reconciliation report](reports/Data_Cleaning_Report.xlsx). Create a fresh local snapshot (use new output paths if these already exist):
+
+```sh
+python -m src.data_cleaning --output data/processed/verified-v2 --report reports/Data_Cleaning_Report_local.xlsx
+python -m unittest discover -s tests -v
+```
+
 ## Next milestone
 
-Implement typed cleaning and test CSV export/reload parity without modifying the source. MySQL import and Power BI Desktop validation remain separate milestones; no database counts, DAX results, or dashboard files have been verified yet.
+Define KPI populations and grains, then design the relational schema around the verified keys. MySQL import and Power BI Desktop validation remain separate milestones; no database counts, DAX results, or dashboard files have been verified yet.
