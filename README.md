@@ -85,3 +85,5 @@ flowchart LR
 ```
 
 The [business KPI workbook](reports/Business_KPI_Summary.xlsx) contains monthly performance, state-level delivered counts, payment methods and installments, delivery duration, the review comparison, and RFM. Rebuild it with `python -m src.operations`. See the [data dictionary](documentation/data_dictionary.md) and [full reproducibility guide](documentation/reproducibility_guide.md).
+
+For a short portfolio demo and likely interview questions, see the [recruiter walkthrough](documentation/interview_walkthrough.md).
