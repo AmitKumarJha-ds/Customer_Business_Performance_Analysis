@@ -26,3 +26,5 @@ Create `Calendar = CALENDAR(MIN(Orders[purchase_date]), MAX(Orders[purchase_date
 4. **Delivery & Satisfaction:** Late rates, average days and average review score; state/date filters. Show eligible and excluded counts. Use the published reviewed-order comparison as a separate static insight, not as a replacement for the review-record KPI.
 
 Use navy headings, teal for baseline, orange for delayed orders, and consistent accessible labels. On Desktop validate slicers, tooltip denominators, and relationship interactions; capture only genuine, non-identifying screenshots. Do not commit a PBIX embedding source rows under the current data policy.
+
+For copy-ready CSV queries and unsliced acceptance targets, see the [Power Query setup](power_query.md).
