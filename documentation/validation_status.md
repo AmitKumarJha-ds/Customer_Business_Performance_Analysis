@@ -10,3 +10,7 @@
 | Power BI | Local eight-table export verified by Python. Model, page design and DAX are a desktop handoff, not a PBIX or a validated dashboard. Verify types, relationships, interactions and KPI parity on Windows before capturing authentic screenshots. |
 
 The project is not fully complete under the original acceptance criteria: live MySQL reconciliation and Power BI Desktop validation are external gates. Artifacts are grouped by purpose rather than creating empty files or duplicating screenshots. The source and BI package are local-only; a PBIX that embeds row-level records should not be committed under the current data policy.
+
+## Standalone release
+
+The alternative runtime is verified: DuckDB loaded eight audited CSVs, enforced the source keys, and matched ten independently calculated aggregates against Python. `src/duckdb_validation.py` runs in memory and creates no persistent database. The four-tab Streamlit dashboard loads existing public aggregates only. Tests cover initial totals, a May 2018 month filter, category-list length, and an empty RFM selection. The original MySQL and Power BI gates are still pending and are not prerequisites for this standalone edition.

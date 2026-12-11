@@ -87,3 +87,15 @@ flowchart LR
 The [business KPI workbook](reports/Business_KPI_Summary.xlsx) contains monthly performance, state-level delivered counts, payment methods and installments, delivery duration, the review comparison, and RFM. Rebuild it with `python -m src.operations`. See the [data dictionary](documentation/data_dictionary.md) and [full reproducibility guide](documentation/reproducibility_guide.md).
 
 For a short portfolio demo and likely interview questions, see the [recruiter walkthrough](documentation/interview_walkthrough.md).
+
+## Run the verified standalone edition
+
+The standalone edition uses **DuckDB** for SQL reconciliation and **Streamlit** for the interactive dashboard. DuckDB loaded all eight Olist tables and independently matched ten Python KPI aggregates. The dashboard reads published aggregates only: Executive overview, Sales & product, Customers & RFM, and Delivery & reviews. Controls are scoped to their own sections; full-period KPI cards do not change when you filter a chart.
+
+```sh
+python -m pip install -r requirements.txt -r requirements-standalone.txt
+python -m src.duckdb_validation
+python -m streamlit run app/dashboard.py
+```
+
+The DuckDB command requires the eight local raw CSVs; viewing the dashboard does not. See [SQL validation evidence](outputs/summaries/duckdb_validation.json) and [release status](documentation/validation_status.md). DuckDB and Streamlit are working alternatives, not a live MySQL import or a Power BI PBIX.
