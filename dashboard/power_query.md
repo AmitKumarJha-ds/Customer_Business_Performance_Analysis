@@ -72,3 +72,17 @@ Apply changes; add the relationships, calendar, and measures from the [model gui
 | Average Delivery Days | 12.56 displayed |
 
 After the baseline matches, test a single purchase month against the monthly worksheet in `Business_KPI_Summary.xlsx`. A category selection should change item revenue but should not change order-level delivery measures. Keep the resulting import-mode PBIX local because it embeds source-level rows.
+
+## Desktop filter acceptance test
+
+Use a temporary validation page with a calendar slicer and category slicer. For this test only, let both slicers interact with all cards so an unexpected filter path is visible. Do not copy this interaction configuration to production pages that mix product-specific and order-level visuals.
+
+1. Select **May 2018** with no category filter. Expect **6,873 total orders**, **6,749 delivered orders**, **BRL 977,544.69** item revenue, **BRL 151,229.83** freight, **6,693** delivered customers, and **556 late of 6,749 eligible**. Repeat purchase rate should be **53 / 6,693**, or **0.79%** displayed.
+2. Keep May selected and choose **`health_beauty`**. Item revenue should drop to **BRL 94,534.38**, and the measure below should show **669**. The total orders, delivered orders, eligible deliveries and late deliveries cards should remain unchanged. If any change, check relationship direction and disable unintended bidirectional filtering.
+
+```dax
+Delivered Item Orders =
+CALCULATE(DISTINCTCOUNT(Items[order_id]), Orders[order_status] = "delivered")
+```
+
+Targets were computed from the local CSV export, not observed in Desktop. Reproduce with `python -m src.bi_acceptance data/processed/powerbi-v1` and compare with the [aggregate fixture](../outputs/summaries/powerbi_filter_targets.json).

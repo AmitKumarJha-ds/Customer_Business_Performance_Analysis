@@ -1,0 +1,24 @@
+{
+  "purchase_month": "2018-05",
+  "month_only": {
+    "total_orders": 6873,
+    "delivered_orders": 6749,
+    "item_revenue_cents": 97754469,
+    "freight_cents": 15122983,
+    "unique_customers": 6693,
+    "repeat_customers": 53,
+    "late_deliveries": 556,
+    "eligible_deliveries": 6749
+  },
+  "month_and_category": {
+    "category_label": "health_beauty",
+    "item_revenue_cents": 9453438,
+    "delivered_item_orders": 669,
+    "unchanged_order_level_metrics": [
+      "total_orders",
+      "delivered_orders",
+      "eligible_deliveries",
+      "late_deliveries"
+    ]
+  }
+}
