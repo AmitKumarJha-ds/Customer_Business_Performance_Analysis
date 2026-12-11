@@ -28,3 +28,7 @@ Create `Calendar = CALENDAR(MIN(Orders[purchase_date]), MAX(Orders[purchase_date
 Use navy headings, teal for baseline, orange for delayed orders, and consistent accessible labels. On Desktop validate slicers, tooltip denominators, and relationship interactions; capture only genuine, non-identifying screenshots. Do not commit a PBIX embedding source rows under the current data policy.
 
 For copy-ready CSV queries and unsliced acceptance targets, see the [Power Query setup](power_query.md).
+
+### Apply the report theme
+
+In Desktop, choose **View → Themes → Browse for themes** and select [`InsightMart_Olist.theme.json`](InsightMart_Olist.theme.json). Assign teal to on-time and burnt orange to late explicitly; a theme palette alone does not guarantee stable category colors across visuals. Show outcome names or values alongside color. Use the subtitle **Brazilian Olist transactions · BRL** on the executive page to distinguish the data from the fictional company. Desktop import of the theme remains unverified here.

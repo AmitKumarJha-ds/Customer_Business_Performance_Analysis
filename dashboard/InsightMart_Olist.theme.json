@@ -1,0 +1,10 @@
+{
+  "name": "InsightMart | Olist Brazil",
+  "dataColors": ["#227F86", "#16465A", "#B85522", "#5875A4", "#80679A", "#536C42", "#A26C39", "#667787"],
+  "background": "#F4F7F9",
+  "foreground": "#193447",
+  "tableAccent": "#227F86",
+  "good": "#227F86",
+  "neutral": "#667787",
+  "bad": "#B85522"
+}
